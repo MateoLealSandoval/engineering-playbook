@@ -1,0 +1,6 @@
+# Cada ruta tiene un responsable que debe aprobar los cambios.
+# Reemplaza los equipos por los de tu organización.
+*                       @TU_ORG/tech-leads
+/infra/                 @TU_ORG/plataforma
+/.github/workflows/     @TU_ORG/plataforma
+/docs/                  @TU_ORG/tech-leads
